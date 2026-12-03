@@ -82,9 +82,9 @@ public class DescargaMultiple extends JFrame {
         barra2.setValue(0);
         barra3.setValue(0);
 
-        hilo1 = new Thread(new Descarga("Archivo 1", barra1));
-        hilo2 = new Thread(new Descarga("Archivo 2", barra2));
-        hilo3 = new Thread(new Descarga("Archivo 3", barra3));
+      hilo1 = new Thread(new Descarga("Archivo 1", barra1, this));
+       hilo2 = new Thread(new Descarga("Archivo 2", barra2, this));
+        hilo3 = new Thread(new Descarga("Archivo 3", barra3, this));
 
         hilo1.start();
         hilo2.start();
